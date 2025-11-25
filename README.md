@@ -1,0 +1,2 @@
+# Serverless-Task-Manager-Workflow-Management-System
+A web-based workflow and task management application that allows users to create projects, add task lists, assign tasks, upload files, and collaborate in real time. The system uses a serverless backend to ensure scalability, low cost, and high availability. Users can securely log in, manage their boards (like Trello), and store files in the cloud. 
